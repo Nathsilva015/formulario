@@ -26,7 +26,7 @@ button{
     background: rgba(0, 0, 255, 0.671);
 }
 
-h3{
+h2{
     color: rgba(0, 0, 255, 0.671);
     width: 100%;
     text-align: center;
@@ -36,4 +36,27 @@ h3{
     display: flex;
     gap: 20px;
     align-items: flex-start;
+}
+
+#segundo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 550px;
+}
+
+.tarjeta {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    border: 1px solid #eeeeee;
+    box-sizing: border-box;
+}
+
+.tarjeta h3{
+    color: rgba(0, 0, 255, 0.671);
+    text-align: left;
+    margin-top: 0;
 }

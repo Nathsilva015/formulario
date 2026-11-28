@@ -30,10 +30,20 @@ function mostrardatos(){
     for(let i = 0; i < personas.length; i++){
         console.log(personas [i].nombre)
         const contenedor = document.createElement("div");
-        const parrafo = document.createElement("p");
-        parrafo.textContent = personas[i].nombre + " - " + personas[i].edad + " - " + personas[i].correo + " - " + personas[i].ciudad 
+        contenedor.classList.add("tarjeta")
+        const parrafo = document.createElement("h3");
+        parrafo.textContent = personas[i].nombre  
+        const parrafo2 = document.createElement("p");
+        parrafo2.textContent= personas[i].edad + " años"
+        const parrafo3 = document.createElement("p");
+        parrafo3.textContent = personas[i].correo 
+        const parrafo4 = document.createElement("p");
+        parrafo4.textContent= personas[i].ciudad 
 
         contenedor.appendChild(parrafo)
+        contenedor.appendChild(parrafo2)
+        contenedor.appendChild(parrafo3)
+        contenedor.appendChild(parrafo4)
 
         segundo.appendChild(contenedor)
 
