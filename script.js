@@ -2,7 +2,7 @@ let nombre = document.getElementById("nombre")
 let edad = document.getElementById("edad")
 let correo = document.getElementById("email")
 let ciudad = document.getElementById("ciudad")
-let btn = document.getElementById("btn")
+let formulario = document.querySelector("form")
 let segundo = document.getElementById("segundo")
 
 
@@ -23,6 +23,7 @@ function enviar(e){
     localStorage.setItem("personas", JSON.stringify(personas))
 
     mostrardatos()
+    formulario.reset()
 }
 
 function mostrardatos(){
@@ -40,10 +41,24 @@ function mostrardatos(){
         const parrafo4 = document.createElement("p");
         parrafo4.textContent= personas[i].ciudad 
 
+        const boton = document.createElement("button");
+        boton.type = "button";
+        boton.textContent = "Eliminar";
+        boton.classList.add("eliminar")
+        boton.addEventListener("click", function(){
+            personas.splice(i, 1)
+
+            localStorage.setItem("personas", JSON.stringify(personas))
+
+            mostrardatos()
+        })
+
+
         contenedor.appendChild(parrafo)
         contenedor.appendChild(parrafo2)
         contenedor.appendChild(parrafo3)
         contenedor.appendChild(parrafo4)
+        contenedor.appendChild(boton)
 
         segundo.appendChild(contenedor)
 
@@ -52,4 +67,4 @@ function mostrardatos(){
 
 mostrardatos()
 
-btn.addEventListener("click", enviar)
+formulario.addEventListener("submit", enviar)
