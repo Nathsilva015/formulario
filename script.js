@@ -15,7 +15,10 @@ function enviar(e){
         alert("Por favor, completa todos los campos.");
         return;
     }
-    
+    if (edad.value < 0 || edad.value > 99) {
+    alert("Debes ingresar una edad valida")
+    return
+}    
     let persona = {
         nombre: nombre.value,
         edad: edad.value,
