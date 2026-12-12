@@ -11,6 +11,11 @@ let personas = JSON.parse(localStorage.getItem("personas")) || []
 
 function enviar(e){
     e.preventDefault();
+    if ([nombre.value, edad.value, correo.value, ciudad.value].some(valor => valor.trim() === "")) {
+        alert("Por favor, completa todos los campos.");
+        return;
+    }
+    
     let persona = {
         nombre: nombre.value,
         edad: edad.value,

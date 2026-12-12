@@ -20,10 +20,12 @@ input{
 }
 
 button{
-    padding: 7px 85px;
+    padding: 7px;
+    width: 100%;
     border-radius: 20px;
     border: none;
     background: rgba(0, 0, 255, 0.671);
+    color: white;
 }
 
 h2{
